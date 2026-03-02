@@ -268,5 +268,6 @@ func help() {
 	fmt.Println("10.exit---закрыть программу")
 	fmt.Println("help--список команд")
 	fmt.Println("------------------------------")
+	fmt.Println("Привет")
 
 }
